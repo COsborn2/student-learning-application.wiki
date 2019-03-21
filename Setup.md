@@ -5,6 +5,7 @@ This page is intended to provide enough detail to reproduce the production and d
 ## Before Continuing
 
 NOTE: The below instructions do not provide any access to accounts used in the development process. As of the time of writing, all of the used technologies can be obtained for free. For the purposes of this application it is unnecessary to use anything above the free tiers.
+
 NOTE: The below steps assume that `nodemon` is provided as a global pacakage. If you do not have `nodemon` as a global installation you can install it globally using `npm install -g nodemon` or you can install it as a development dependency with `npm install nodemon --save-dev`
 
 ## Setup Process
