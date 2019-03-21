@@ -1,5 +1,3 @@
-# Setup
-
 This page is intended to provide enough detail to reproduce the production and development environments.
 
 ## Before Continuing
