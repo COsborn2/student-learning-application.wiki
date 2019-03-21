@@ -11,7 +11,7 @@ This information pertains only to the backend implementation and is intended onl
     * <a href="https://github.com/COsborn2/student-learning-application/wiki/AppStructure#mongoosejs">mongoose.js</a>
 * <a href="https://github.com/COsborn2/student-learning-application/wiki/AppStructure#docs">/docs</a>
 * <a href="https://github.com/COsborn2/student-learning-application/wiki/AppStructure#middleware">/middleware</a>
-* <a href="https://github.com/COsborn2/student-learning-application/wiki/AppStructure#authenticatejs">authenticate.js</a>
+    * <a href="https://github.com/COsborn2/student-learning-application/wiki/AppStructure#authenticatejs">authenticate.js</a>
     * <a href="https://github.com/COsborn2/student-learning-application/wiki/AppStructure#messagejs">message.js</a>
 * <a href="https://github.com/COsborn2/student-learning-application/wiki/AppStructure#models">/Models</a>
     * <a href="https://github.com/COsborn2/student-learning-application/wiki/AppStructure#assignmentjs">assignment.js</a>
