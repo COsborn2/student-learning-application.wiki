@@ -1,6 +1,6 @@
 # "Flashcards Game" Wiki
 
-This wiki contains developmen information and helpful links to assist in the continued development of this project.
+This wiki contains development information and helpful links to assist in the continued development of this project.
 
 ## API Documentation
 
