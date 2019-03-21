@@ -3,5 +3,5 @@
 
 # Development Information
 * <a href="https://github.com/COsborn2/student-learning-application/wiki/Setup">Setup</a>
-* Application Structure // TODO:
-* Description of NPM Scripts // TODO:
+* <a href="https://github.com/COsborn2/student-learning-application/wiki/AppStructure">Application Layout</a>
+* <a href="https://github.com/COsborn2/student-learning-application/wiki/NpmScripts">Description of NPM Scripts</a>
