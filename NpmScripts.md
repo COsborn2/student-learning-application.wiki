@@ -1,5 +1,3 @@
-# NPM Scripts
-
 Subheadings indicate the name of the npm script.
 
 ## client
