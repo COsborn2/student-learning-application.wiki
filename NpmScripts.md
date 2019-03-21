@@ -1,5 +1,22 @@
 Subheadings indicate the name of the npm script.
 
+* <a href="https://github.com/COsborn2/student-learning-application/wiki/NpmScripts#client">client</a>
+* <a href="https://github.com/COsborn2/student-learning-application/wiki/NpmScripts#dev">dev</a>
+* <a href="https://github.com/COsborn2/student-learning-application/wiki/NpmScripts#devserver">dev:server</a>
+* <a href="https://github.com/COsborn2/student-learning-application/wiki/NpmScripts#start">start</a>
+* <a href="https://github.com/COsborn2/student-learning-application/wiki/NpmScripts#test">test</a>
+* <a href="https://github.com/COsborn2/student-learning-application/wiki/NpmScripts#test-client">test-client</a>
+* <a href="https://github.com/COsborn2/student-learning-application/wiki/NpmScripts#test-server">test-server</a>
+* <a href="https://github.com/COsborn2/student-learning-application/wiki/NpmScripts#heroku-postbuild">heroku-postbuild</a>
+* <a href="https://github.com/COsborn2/student-learning-application/wiki/NpmScripts#setup">setup</a>
+* <a href="https://github.com/COsborn2/student-learning-application/wiki/NpmScripts#test-server-standard">test-server-standard</a>
+* <a href="https://github.com/COsborn2/student-learning-application/wiki/NpmScripts#fix-server-standard">fix-server-standard</a>
+* <a href="https://github.com/COsborn2/student-learning-application/wiki/NpmScripts#test-client-standard">test-client-standard</a>
+* <a href="https://github.com/COsborn2/student-learning-application/wiki/NpmScripts#fix-client-standard">fix-client-standard</a>
+* <a href="https://github.com/COsborn2/student-learning-application/wiki/NpmScripts#test-all-standard">test-all-standard</a>
+* <a href="https://github.com/COsborn2/student-learning-application/wiki/NpmScripts#fix-all-standard">fix-all-standard</a>
+* <a href="https://github.com/COsborn2/student-learning-application/wiki/NpmScripts#doc">doc</a>
+
 ## client
 
 Starts the ReactJS frontend
