@@ -8,9 +8,9 @@ NOTE: The below steps assume that `nodemon` is provided as a global pacakage. If
 
 ## Setup Process
 
-At the root of the application you will find the servers package.json. In this json file you will find a scripts property with several defined scripts. For descriptions of each of this scripts and their use cases view the (Description of NPM Scripts) page.
+At the root of the application you will find the servers package.json. In this json file you will find a scripts property with several defined scripts. For descriptions of each of these scripts and their use cases view the (Description of NPM Scripts) page.
 
-To begin, clone this repository and cd into the cloned folder. Execute `npm run setup` to retreive the necessary dependencies for the server and client. If you have the necessary .env file at the root of the application you can now execture `npm run dev` and wait for the NodeJS and React development servers to initalize.
+To begin, clone this repository and cd into the cloned folder. Execute `npm run setup` to retreive the necessary dependencies for the server and client. If you have the necessary .env file at the root of the application you can now execute `npm run dev` and wait for the NodeJS and React development servers to initalize.
 
 ## Creating the necessary env file
 
